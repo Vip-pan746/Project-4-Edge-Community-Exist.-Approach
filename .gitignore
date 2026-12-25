@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+results/
+figures/
+# input panels are large; rebuild with data/download_data.py (or drop your own copies here)
+data/*.npz
